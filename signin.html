@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .transition-transform {
+      transition: transform 0.6s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="flex w-[700px] h-[400px] bg-white rounded-xl shadow-lg overflow-hidden">
+
+    <!-- Sign In Section -->
+    <div class="w-1/2 hover:bg-gradient-to-r from-pink-500 to-pink-700 p-10 flex flex-col justify-center">
+      <h2 class="text-2xl font-bold mb-6">Sign In</h2>
+
+      <!-- Social Icons -->
+      <div class="flex space-x-4 mb-4 text-2xl">
+        <a href="#" class="text-gray-600 hover:text-green-700"><i class="fab fa-google"></i></a>
+        <a href="#" class="text-gray-600 hover:text-blue-600"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-gray-600 hover:text-blue-400"><i class="fab fa-twitter"></i></a>
+      </div>
+
+      <p class="text-sm text-gray-500 mb-4">or use your account</p>
+
+      <!-- Sign In Form -->
+      <form action="dashboard.html" method="POST" class="flex flex-col space-y-3">
+        <input 
+          type="email" 
+          name="email" 
+          placeholder="you@example.com" 
+          class="px-4 py-2 border rounded w-full" 
+          required 
+          pattern="^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+        />
+        <input 
+          type="password" 
+          name="password" 
+          placeholder="Password" 
+          class="px-4 py-2 border rounded w-full" 
+          required 
+        />
+        <a href="#" class="text-sm text-blue-500 hover:underline">Forgot your password?</a>
+        <button 
+          type="submit" 
+          class="bg-red-500 hover:bg-red-600 text-white py-2 rounded-full mt-2">
+          Sign In
+        </button>
+      </form>
+    </div>
+
+    <!-- Sign Up Side Section -->
+    <div class="w-1/2 bg-gradient-to-r from-pink-500 to-pink-700 text-white p-10 flex flex-col justify-center text-center">
+      <h2 class="text-2xl font-bold mb-2">Hello, Friend!</h2>
+      <p class="mb-6">Enter your personal details and start your journey with us</p>
+      <button 
+        onclick="window.location.href='signup.html'" 
+        class="border border-white py-2 px-6 rounded-full hover:bg-white hover:text-red-500 transition">
+        Sign Up
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            display: flex;
+            width: 700px;
+            background: white;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+        }
+        .sidebar {
+            width: 30%;
+            background: darkolivegreen;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .sidebar h2 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .sidebar p {
+            font-size: 12px;
+            margin: 2px 0;
+        }
+        .main-content {
+            width: 70%;
+            padding: 20px;
+            color: darkolivegreen;
+        }
+        .main-content .section-title,
+        .main-content .main-header,
+        .main-content .main-sub-header {
+            color: black;
+        }
+        .main-header-subheader {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+        .main-header {
+            font-size: 14px;
+            font-weight: bold;
+            background: #A7D388;
+            padding: 5px;
+            text-align: left;
+        }
+        .main-sub-header {
+            font-size: 12px;
+            font-style: normal;
+            background: #A7D388;
+            padding: 5px;
+            text-align: left;
+        }
+        .summary-section {
+            font-size: 12px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .section-title {
+            background: #A7D388;
+            padding: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        h4, h5, h6 {
+            margin-bottom: 2px;
+            font-size: 11px;
+        }
+        h4 + p,
+        h5 + p,
+        h6 + p {
+            margin-top: 0;
+            font-size: 11px;
+        }
+        .experience-entry {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-weight: bold;
+            margin-bottom: 1px;
+            font-size: 11px;
+        }
+        .education-entry {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-weight: bold;
+            margin-bottom: 1px;
+            font-size: 11px;
+        }
+        .main-content p,
+        .main-content ul {
+            font-size: 11px;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .sidebar ul {
+            list-style-type: none;
+            padding: 0;
+            line-height: 2.5;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Main Content (Now on the Left) -->
+        <div class="main-content">
+            <div class="main-header-subheader">
+                <div class="main-header">Onyealilam Deborah Oluomachukwu, B.Eng</div>
+                <div class="main-sub-header">Metallurgical and Materials Engineer</div>
+            </div>
+
+            <div class="summary-section">
+                Passionate and detail-oriented Metallurgical and Materials Engineer with a strong foundation in material science and engineering principles. Adept at analyzing material properties and implementing practical solutions to engineering problems. Experienced in teaching, technical reporting, and supporting industrial operations. Eager to contribute technical expertise, problem-solving skills, and collaborative spirit to forward-thinking engineering teams.
+            </div>
+
+            <div class="section-title">Professional Experience</div>
+            <div class="experience-entry">
+                <h4>National Youth Service Corps, Benin City, Edo</h4>
+                <span>2022 - 2023</span>
+            </div>
+            <p><strong>Teacher</strong></p>
+            <ul>
+                <li>Facilitated educational programs at Airforce Primary School, Benin City.</li>
+                <li>Enhanced student engagement and learning outcomes.</li>
+            </ul>
+
+            <div class="experience-entry">
+                <h4>Ucheson Iron and Steel Limited, Sabo, Kano</h4>
+                <span>2020</span>
+            </div>
+            <p><strong>Secretary</strong></p>
+            <ul>
+                <li>Managed financial records.</li>
+                <li>Supervised operations, leading to a 15% increase in efficiency.</li>
+            </ul>
+
+            <div class="experience-entry">
+                <h4>Nigerian College of Aviation Technology, Samaru, Zaria</h4>
+                <span>2018</span>
+            </div>
+            <p><strong>Industrial Trainee</strong></p>
+            <ul>
+                <li>Gained hands-on experience in aviation technology.</li>
+                <li>Contributed to technical projects and maintenance tasks.</li>
+            </ul>
+
+            <div class="section-title">Education</div>
+            <div class="education-entry">
+                <p><strong>B.Eng, Metallurgical and Materials Engineering</strong></p>
+                <span>2014 - 2021</span>
+            </div>
+            <p>Ahmadu Bello University</p>
+        </div>
+
+        <!-- Sidebar (Now on the Right) -->
+        <div class="sidebar">
+            <img src="profile.jpeg" alt="Profile Photo">
+            <h2>Onyealilam Deborah Oluomachukwu</h2>
+            <p>FHZ 20b, Ibadan Street, Sabon-Gari</p>
+            <p>Kaduna, Nigeria, 810103</p>
+            <p>(+234) 909-9786-311</p>
+            <p>Onyealilamdehbeie@gmail.com</p>
+            <br>
+            <h3 style="margin-bottom: 5px; font-size: 14px;">Key Skills</h3>
+            <ul>
+                <li>Interpersonal Skills</li>
+                <li>Public Speaking</li>
+                <li>Work with Minimal Supervision</li>
+                <li>Communication Etiquette</li>
+                <li>Negotiation Skills</li>
+                <li>Dispute Resolution</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
